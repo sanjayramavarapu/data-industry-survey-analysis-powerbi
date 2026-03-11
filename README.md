@@ -8,7 +8,7 @@ An interactive Power BI dashboard built to visualize and analyze survey response
 
 | File | Description |
 |------|-------------|
-| `PowerBI_Project.pbix` | Main Power BI report file |
+| `Data_Industry_Survey_Analysis.pbix` | Main Power BI report file |
 
 ---
 
