@@ -43,7 +43,7 @@ The dashboard consists of a single, fully interactive page with the following vi
 
 ## 📊 Dataset
 
-The dataset is based on a real-world survey of data professionals, collected by [Alex Freberg (Alex the Analyst)](https://www.youtube.com/@AlexTheAnalyst). It contains **630 records** across **28 columns**, covering:
+The dataset is based on a real-world survey of data professionals, collected by [Alex Freberg (Alex the Analyst)](https://www.youtube.com/@AlexTheAnalyst). It contains **617 records** across **28 columns**, covering:
 
 - Job title / current role
 - Annual salary range
